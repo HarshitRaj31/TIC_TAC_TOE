@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: #0f172a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  color: white;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.title2 span {
+  color: #38bdf8;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 10px;
+}
+
+.boxes {
+  width: 120px;
+  height: 120px;
+  background: #1e293b;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
+
+.boxes:hover {
+  background: #334155;
+}
+
+.boxes img {
+  width: 70px;
+  height: 70px;
+}
+
+.reset {
+  margin-top: 25px;
+  padding: 10px 25px;
+  font-size: 18px;
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset:hover {
+  background: #0ea5e9;
+  color: white;
+}
+.boxes img{
+    margin: 50px,30px;
+}
+.typewriter::before {
+  content: "";
+  animation: words 10s infinite;
+  background: linear-gradient(90deg, #12f2ff, #00ffa2);
+  -webkit-background-clip: text;
+  
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes words {
+  0%, 25% { content: "TIC"; }
+  30%, 50% { content: "TIC-TAC"; }
+  55%, 75% { content: "TIC-TAC-TOE"; }
+  80%, 100% { content: "TIC-TAC-TOE"; }
+}
